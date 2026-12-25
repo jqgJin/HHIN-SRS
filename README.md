@@ -1,8 +1,5 @@
 # HHIN-SRS
 
-Research code for **Link Prediction in Hierarchical Heterogeneous Information Networks with Role-Specific Walk Statistics**  
-Qinggeng Jin, Jie Cui, Wujie Hu, Yongjie Liang and Jinzhao Wu
-
 HHIN-SRS propagates messages separately along main and auxiliary relations. Structural residual scoring (SRS) compares short walks on the full graph with walks restricted to the target endpoint types. The three statistics are two-step walks, three-step walks and resource allocation.
 
 ## Rebuild the numerical results
