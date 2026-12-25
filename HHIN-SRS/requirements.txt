@@ -1,0 +1,6 @@
+# CPU analysis and the resampled Hetionet run (Python 3.10.8).
+# For the original CUDA runs use requirements-server.txt instead.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.1
+torch==2.8.0

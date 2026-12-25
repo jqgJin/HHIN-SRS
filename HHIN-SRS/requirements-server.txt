@@ -1,0 +1,6 @@
+# Original LP, encoder and primary Hetionet runs, Python 3.7.16.
+# Use the existing PyTorch 1.6.0 CUDA 10.1 build for GPU training.
+numpy==1.19.2
+scipy==1.5.2
+scikit-learn==0.23.2
+torch==1.6.0

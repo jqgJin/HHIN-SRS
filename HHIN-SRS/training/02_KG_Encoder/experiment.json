@@ -1,0 +1,43 @@
+{
+  "device": "cuda:0",
+  "threads": 8,
+  "split_seed": 42,
+  "dim": 64,
+  "dropout": 0.1,
+  "attr_weight": 0.5,
+  "path_weight": 0.1,
+  "neighbors": 32,
+  "epochs": 200,
+  "batch_size": 128,
+  "negatives": 32,
+  "aux_batch": 512,
+  "aux_negatives": 4,
+  "aux_batches": 100,
+  "aux_weight": 0.1,
+  "lr": 0.001,
+  "l2": 1e-06,
+  "eval_every": 5,
+  "patience": 10,
+  "min_delta": 1e-05,
+  "eval_negatives": 10,
+  "encode_chunk": 512,
+  "eval_batch": 16,
+  "candidate_chunk": 2048,
+  "code": {
+    "run.py": "42a3930486c42efdef38646ec96e4ee5b6306c81e44dd97507f941943ede2aa6",
+    "data.py": "e42698fa6ecac4e4210d81e69b77cb3bd7dcad0f8bf92a3b3956ef0ce166032c",
+    "model.py": "a0000921d14892b7a82df6977e7fa8c0881bbc27109329f42193e983f4791665"
+  },
+  "environment": {
+    "python": "3.7.16",
+    "torch": "1.6.0",
+    "numpy": "1.19.2",
+    "scipy": "1.5.2",
+    "sklearn": "0.23.2",
+    "cuda_build": "10.1",
+    "device": "cuda:0",
+    "platform": "Linux-3.10.0-693.11.1.el7.x86_64-x86_64-with-centos-7.4.1708-Core",
+    "gpu": "NVIDIA GeForce GTX 1080 Ti",
+    "gpu_memory_bytes": 11721572352
+  }
+}

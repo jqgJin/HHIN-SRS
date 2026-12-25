@@ -1,0 +1,94 @@
+{
+  "format_version": 3,
+  "config": {
+    "mode": "paper",
+    "datasets": [
+      "amazon",
+      "LastFM",
+      "PubMed"
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "conditions": [
+      "rgcn",
+      "simplehgn",
+      "neural",
+      "pooled",
+      "full",
+      "flat"
+    ],
+    "threads": 4,
+    "device": "cuda",
+    "development_seed": 11,
+    "lr_grid": [
+      0.001,
+      0.002
+    ],
+    "probe_epochs": 40,
+    "protocol": "hgb",
+    "split_seed": 123,
+    "feature_seed": 321,
+    "candidate_seed": 1,
+    "dim": 64,
+    "rank": 16,
+    "epochs": 800,
+    "fine_epochs": 200,
+    "patience": 40,
+    "warm_patience": 160,
+    "min_warm_epochs": 200,
+    "warm_schedule": "cosine",
+    "eval_every": 5,
+    "selection": "auc",
+    "lr": 0.002,
+    "encoder_lr_ratio": 0.1,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "matrix_penalty": 0.0001,
+    "bpr_weight": 0.5,
+    "train_negatives": 4,
+    "bank_negatives": 16,
+    "eval_negatives": 10,
+    "audit_negatives": 10,
+    "batch_size": 4096,
+    "limit": 0,
+    "policy": {},
+    "selection_track": "benchmark",
+    "anchor_strength": 1.0,
+    "cross_multiplier": 10.0,
+    "lr_patience": 15,
+    "min_delta": 0.0001,
+    "path_head_chunk": 16,
+    "hierarchy_ridge": 0.001
+  },
+  "environment": {
+    "scipy": "1.5.2",
+    "python": "3.7.16",
+    "torch": "1.6.0",
+    "numpy": "1.19.2",
+    "cuda_build": "10.1",
+    "device": "cuda",
+    "threads": 4
+  },
+  "code_sha256": "40a43d92b96546cf41826a249755d43b5bf73bc5409ed146f2caef1ccd041899",
+  "choices": null,
+  "data": {
+    "amazon": {
+      "source": "amazon",
+      "sha256": "bb6142ef997ea439596770af2873cb28456f146105a36ba11b3e72a915381c5a"
+    },
+    "LastFM": {
+      "source": "LastFM",
+      "sha256": "4a7e957b0368c868225a46bcb9c73d85aa30be6cdb6655ed38c244a781347f15"
+    },
+    "PubMed": {
+      "source": "PubMed",
+      "sha256": "e59b74c8ad2271f2e9ca276038053726e05b202116e0c6c7ceee0e44f70264f0"
+    }
+  },
+  "scope": "Internal controls + matched RGCN/SimpleHGN ports; NOT official end-to-end reproduction or SOTA"
+}
